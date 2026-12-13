@@ -309,8 +309,8 @@ The four final Python files pass static Python syntax parsing; physical executio
 
 ## 13. Contributors and acknowledgments
 
-Developed as a collaborative Caltech ME 8 project by **Lindsey L. Niu** ([@Lindsey648](https://github.com/Lindsey648)) and **Amy** ([@amy6390](https://github.com/amy6390)). Individual task ownership is not specified here because the source snapshot does not establish each partner's exact contributions.
+Developed as a collaborative Caltech ME 8 project by **Lindsey L. Niu** ([@Lindsey648](https://github.com/Lindsey648)) and **Amy** ([@amy6390](https://github.com/amy6390)). 
 
-Course instruction: Professor Günter Niemeyer. The repository includes course-provided starter code and supporting materials alongside project development work. This personal archive does not imply sole authorship of the shared implementation.
+Course instruction: Professor Günter Niemeyer. 
 
-No repository-wide license is specified in the supplied archive. Permission from the relevant authors and course staff should be obtained before public redistribution of shared code or course materials.
+Permission from the relevant authors and course staff should be obtained before public redistribution of shared code or course materials.
